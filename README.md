@@ -12,6 +12,11 @@ fictional calls, recorded from the real app, AI answers included. No sign-up nee
 
 ![Today, an opportunity with "Why it fits", then an answer drafted by AI from approved facts, with the facts it was built from](docs/screenshots/demo.gif)
 
+**How it's built, in three lines**
+- Python (FastAPI) and PostgreSQL, with row-level security for tenant isolation; a React web app whose API calls are generated from the API's own schema.
+- Code decides, AI explains: fit, priorities and deadlines are tested functions; AI drafts only from approved facts, and the code rejects any answer that cites a fact it wasn't given.
+- 65 business rules, each with an ID, a source in the spec and examples that run as tests; CI fails when a rule has no code or no test. [More below](#how-it-is-built).
+
 ## Status
 
 This is the Phase 1 MVP, paused before launch. It is a portfolio piece, not a live service.
